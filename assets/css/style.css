@@ -1,0 +1,47 @@
+#intro.wrapper.fullscreen {
+  height: auto;
+  min-height: 0;
+  padding: 0;
+}
+
+@media screen and (max-width: 736px) {
+  #intro.wrapper.fullscreen {
+    padding: 3.5em 0 0;
+  }
+}
+
+/* .movie_wrap {
+  position: relative;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.movie_wrap video {
+  position: static;
+  display: block;
+  width: calc(100% + 2px);
+  height: calc(100% + 2px);
+  margin: -1px 0 0 -1px;
+  object-fit: cover;
+  clip-path: inset(1px 1px);
+} */
+
+.movie_wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1508 / 944;
+  overflow: hidden;
+  transform: translateZ(0);
+}
+
+.movie_wrap video {
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  width: calc(100% + 4px);
+  height: calc(100% + 4px);
+  object-fit: cover;
+  display: block;
+}

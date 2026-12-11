@@ -1,0 +1,562 @@
+<!DOCTYPE HTML>
+
+<html lang="ko">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<title>Portfolio</title>
+
+	<link rel="stylesheet" href="assets/css/main.css" />
+	<link rel="stylesheet" href="assets/css/icomoon.css" />
+	<noscript>
+		<link rel="stylesheet" href="assets/css/noscript.css" />
+	</noscript>
+	<link rel="stylesheet" href="./assets/css/style.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+	<link rel="stylesheet" href="./assets/css/shorts-slider.css">
+	<link rel="stylesheet" href="./assets/css/artwork-modal.css">
+</head>
+
+<body class="is-preload">
+
+	<!-- Sidebar -->
+	<section id="sidebar">
+		<div class="inner">
+			<nav>
+				<ul>
+					<li><a href="#intro">Hello</a></li>
+					<li><a href="#one">Portfolio</a></li>
+					<li><a href="#two">Shorts</a></li>
+					<li><a href="#three">About Me</a></li>
+				</ul>
+			</nav>
+		</div>
+	</section>
+
+	<!-- Wrapper -->
+	<div id="wrapper">
+		<!-- Intro -->
+		<section id="intro" class="wrapper style1 fullscreen fade-up">
+			<div class="movie_wrap">
+				<video muted="" preload="true" loop autoplay webkit-playsinline="webkit-playsinline"
+					playsinline="playsinline">
+					<source src="video/banner.mp4" type="video/mp4">
+				</video>
+			</div>
+		</section>
+
+		<!-- One -->
+		<section id="one" class="wrapper style2 spotlights">
+			<div class="page-section">
+				<div class="hero-section">
+					<div class="hero-scroll">
+						<div class="hero-track">
+							<!-- 브랜드 -->
+							<div class="hs-item set-bg" data-setbg="images/pic01.png">
+								<div class="hs-info">
+									<h5>BRAND</h5>
+									<p>브랜드 창작·기획</p>
+								</div>
+								<div class="brand-btn">
+									<ul>
+										<li>
+											<a href="https://ryeong814.github.io/Lil-Flops/" target="_blank">Web
+												Site</a>
+										</li>
+										<li>
+											<a href="https://ryeong814.github.io/Lil-Flops_Webguide/"
+												target="_blank">Web Guide</a>
+										</li>
+										<li>
+											<a href="https://ryeong814.github.io/Lil-Flops_e-book/"
+												target="_blank">e-book</a>
+										</li>
+										<li>
+											<a href="https://ryeong814.github.io/Lil-Flops_e-book_portrait/"
+												target="_blank">e-book</a>
+										</li>
+									</ul>
+								</div>
+							</div>
+
+							<!-- 작업물 -->
+							<div class="hs-item set-bg" data-setbg="images/pic02.png">
+								<div class="hs-info">
+									<h5>Artwork Design</h5>
+									<p>작품 설명글</p>
+								</div>
+								<div class="brand-btn">
+									<ul>
+										<li>
+											<a href="images/work_bc01.png" class="artwork-open" data-gallery="book-cover">Book Cover</a>
+											<a href="images/work_bc02.png" data-gallery-item="book-cover" hidden></a>
+											<a href="images/work_bc03.png" data-gallery-item="book-cover" hidden></a>
+											<a href="images/work_bc04.png" data-gallery-item="book-cover" hidden></a>
+										</li>
+										<li>
+											<a href="images/work_cn01.jpg" class="artwork-open" data-gallery="card-news">Card News</a>
+											<a href="images/work_cn02.jpg" data-gallery-item="card-news" hidden></a>
+											<a href="images/work_cn03.jpg" data-gallery-item="card-news" hidden></a>
+											<a href="images/work_cn04.jpg" data-gallery-item="card-news" hidden></a>
+											<a href="images/work_cn05.jpg" data-gallery-item="card-news" hidden></a>
+											<a href="images/work_cn06.jpg" data-gallery-item="card-news" hidden></a>
+										</li>
+										<li>
+											<a href="images/work_p01.png" class="artwork-open" data-gallery="poster">Poster</a>
+											<a href="images/work_p02.png" data-gallery-item="poster" hidden></a>
+											<a href="images/work_p03.png" data-gallery-item="poster" hidden></a>
+										</li>
+										<!-- <li>
+											<a href="images/work_01.jpg" class="artwork-open" data-gallery="same_category_name">?</a>
+											<a href="images/work_02.jpg" data-gallery-item="same_category_name" hidden></a>
+										</li> -->
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Two -->
+		<section id="two" class="wrapper style3 fade-up slider-section">
+			<div class="inner">
+				<div class="slider-header">
+					<h2>Short-form</h2>
+					<p>세로형 숏츠 작업물입니다.</p>
+				</div>
+
+				<div class="swiper shortsSwiper">
+					<div class="swiper-wrapper">
+						<!--
+                        data-video-url: 유튜브 주소 혹은 파일 경로 / 클릭 시 보이게 하기 위한 연결
+                        data-video-type: 'vertical' (세로) 또는 'horizontal' (가로) 
+                    -->
+						<!-- 영상1 -->
+						<div class="swiper-slide video-card" data-video-url="./video/live/shortform_01.mp4"
+							data-video-type="vertical">
+							<div class="thumbnail-box aspect-shorts">
+								<video src="./video/live/shortform_01.mp4"></video>
+								<div class="play-overlay">
+									<div class="play-circle shorts-play">
+										<svg viewBox="0 0 24 24">
+											<path d="M8 5v14l11-7z" />
+										</svg>
+									</div>
+								</div>
+							</div>
+							<div class="info-box">
+								<h3 class="card-title">Branding Clip</h3>
+								<h5 class="card-desc">브랜드 소개 영상</h5>
+							</div>
+						</div>
+
+						<!-- 영상2 -->
+						<div class="swiper-slide video-card" data-video-url="./video/live/shortform_02.mp4"
+							data-video-type="vertical">
+							<div class="thumbnail-box aspect-shorts">
+								<video src="./video/live/shortform_02.mp4"></video>
+								<div class="play-overlay">
+									<div class="play-circle shorts-play">
+										<svg viewBox="0 0 24 24">
+											<path d="M8 5v14l11-7z" />
+										</svg>
+									</div>
+								</div>
+							</div>
+							<div class="info-box">
+								<h3 class="card-title">Product AD</h3>
+								<h5 class="card-desc">제품 광고</h5>
+							</div>
+						</div>
+
+						<!-- 영상3 -->
+						<div class="swiper-slide video-card" data-video-url="./video/live/shortform_03.mp4"
+							data-video-type="vertical">
+							<div class="thumbnail-box aspect-shorts">
+								<video src="./video/live/shortform_03.mp4"></video>
+								<div class="play-overlay">
+									<div class="play-circle shorts-play">
+										<svg viewBox="0 0 24 24">
+											<path d="M8 5v14l11-7z" />
+										</svg>
+									</div>
+								</div>
+							</div>
+							<div class="info-box">
+								<h3 class="card-title">Mood Film</h3>
+								<h5 class="card-desc">비주얼 쇼케이스</h5>
+							</div>
+						</div>
+
+						<!-- 영상4 -->
+						<!-- <div class="swiper-slide video-card" data-video-url="./video/live/shorts_4.mp4"
+							data-video-type="vertical">
+							<div class="thumbnail-box aspect-shorts">
+								<video src="./video/live/shortform_04.mp4"></video>
+								<div class="play-overlay">
+									<div class="play-circle shorts-play">
+										<svg viewBox="0 0 24 24">
+											<path d="M8 5v14l11-7z" />
+										</svg>
+									</div>
+								</div>
+							</div>
+							<div class="info-box">
+								<h3 class="card-title">Direct File</h3>
+								<h5 class="card-desc">MP4 Video</h5>
+							</div>
+						</div> -->
+					</div>
+					<div class="swiper-pagination"></div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Three -->
+		<section id="three" class="wrapper style1 slider-section">
+			<div class="inner">
+				<h2>About Me</h2>
+				<p>
+					모르는 것을 배우고자 도전했고, 이런 것들을 만들었습니다.
+				</p>
+				<div class="split style1">
+					<section>
+						<h3>Epilogue</h3>
+						<p>
+							그간 배운 것을 통해 쌓아올린 기록입니다.
+							처음에는 프로그램을 다루는 법도, 무엇을 만들 수 있는지도 몰랐습니다.
+							그렇게 나온 결과물들이 훌륭하다고 안주하진 않지만, 처음부터 하나하나 배우며 완성으로 이어진 경험은 자랑스럽습니다.
+							계속해서 배우고 만들어 결과로 만들어내고 싶습니다.
+						</p>
+						<div class="kioto_progress">
+							<div class="progress_inner">
+								<div class="tool">
+									<h5 class="label">그래픽 포토샵/일러스트/인디자인</span>
+										<h5 class="number">95%</span>
+								</div>
+								<div class="background">
+									<div class="bar">
+										<div class="bar_in" style="width:95%"></div>
+									</div>
+								</div>
+							</div>
+							<div class="progress_inner">
+								<div class="tool">
+									<h5 class="label">설계 figma/XD</span>
+										<h5 class="number">85%</span>
+								</div>
+								<div class="background">
+									<div class="bar">
+										<div class="bar_in" style="width:85%"></div>
+									</div>
+								</div>
+							</div>
+							<div class="progress_inner">
+								<div class="tool">
+									<h5 class="label">웹표준 HTML5/CSS3/JavaScript</span>
+										<h5 class="number">90%</span>
+								</div>
+								<div class="background">
+									<div class="bar">
+										<div class="bar_in" style="width:90%"></div>
+									</div>
+								</div>
+							</div>
+							<div class="progress_inner">
+								<div class="tool">
+									<h5 class="label">영상편집 및 모션그래픽 애니메이션</span>
+										<h5 class="number">85%</span>
+								</div>
+								<div class="background">
+									<div class="bar">
+										<div class="bar_in" style="width:85%"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</section>
+
+					<section>
+						<ul class="contact">
+							<!-- <li>
+								<h3>Address</h3>
+								<span>
+									01999 Somewhere #814<br />
+									Overthe, TN 00000-0000<br />
+									Rainbow
+								</span>
+							</li> -->
+							<li>
+								<h3>Email</h3>
+								<a href="mailto:yeryeong.jung99@gmail@gmail.com">yeryeong.jung99@gmail@gmail.com</a>
+							</li>
+							<li>
+								<h3>Phone</h3>
+								<span>(010) 5607-0767</span>
+							</li>
+							<!-- <li>
+								<h3>Link</h3>
+								<ul class="icons">
+									<li>
+										<a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a>
+									</li>
+									<li>
+										<a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a>
+									</li>
+									<li>
+										<a href="#" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a>
+									</li>
+								</ul>
+							</li> -->
+						</ul>
+					</section>
+				</div>
+			</div>
+		</section>
+	</div>
+
+	<!-- Footer -->
+	<footer id="footer" class="wrapper style1-alt">
+		<div class="inner">
+			<ul class="menu">
+				<li>&copy; All rights reserved.</li>
+				<li>Design: Jung Ye Ryeong</li>
+			</ul>
+		</div>
+	</footer>
+
+	<div class="artwork-modal" id="artworkModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="작업물 갤러리">
+		<div class="artwork-modal__content">
+			<div class="swiper artworkSwiper"><div class="swiper-wrapper"></div></div>
+		</div>
+	</div>
+	<div id="videoModal">
+		<div class="modal-body" id="modalContainer">
+			<div class="btn-close" onclick="closeModal()">CLOSE ×</div>
+			<div id="videoPlayerArea"></div>
+		</div>
+	</div>
+
+	<!-- Scripts -->
+	<script src="assets/js/jquery.min.js"></script>
+	<script src="assets/js/jquery.scrollex.min.js"></script>
+	<script src="assets/js/jquery.scrolly.min.js"></script>
+	<script src="assets/js/browser.min.js"></script>
+	<script src="assets/js/breakpoints.min.js"></script>
+	<script src="assets/js/util.js"></script>
+	<script src="assets/js/main.js"></script>
+
+	<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+	<script src="assets/js/shorts-slider.js"></script>
+	<script src="assets/js/artwork-modal.js"></script>
+
+	<!-- 구름 애니메이션 -->
+	<script src="./assets/js/three.min.js"></script>
+	<script src="./assets/js/vanta.clouds2.min.js"></script>
+	<script>
+		const size = 256;
+		const canvas = document.createElement('canvas');
+		canvas.width = size;
+		canvas.height = size;
+		const ctx = canvas.getContext('2d');
+		const imgData = ctx.createImageData(size, size);
+		const data = imgData.data;
+
+		const rTable = new Uint8Array(size * size);
+		for (let i = 0; i < rTable.length; i++) rTable[i] = Math.random() * 255;
+
+		for (let y = 0; y < size; y++) {
+			for (let x = 0; x < size; x++) {
+				const idx = (y * size + x) * 4;
+				const r = rTable[y * size + x];
+				const g = rTable[((y + 37) % size) * size + ((x + 17) % size)];
+				data[idx] = r;
+				data[idx + 1] = g;
+				data[idx + 2] = Math.random() * 255;
+				data[idx + 3] = 255;
+			}
+		}
+		ctx.putImageData(imgData, 0, 0);
+
+		VANTA.CLOUDS2({
+			el: "#three",
+			mouseControls: true,
+			touchControls: true,
+			gyroControls: false,
+			minHeight: 200.00,
+			minWidth: 200.00,
+			scale: 1.00,
+			backgroundColor: 0xffffff,
+			skyColor: 0x5aaec9,
+			cloudColor: 0xb9e1e6,
+			lightColor: 0xfcf9f0,
+			speed: 1.50,
+			texturePath: canvas.toDataURL()
+		});
+	</script>
+
+	<!-- 마우스 -->
+	<canvas id="gathering-cloud-canvas"
+		style="position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:9999;"></canvas>
+	<script>
+		(function () {
+			const canvas = document.getElementById("gathering-cloud-canvas");
+			const ctx = canvas.getContext("2d");
+
+			let width = (canvas.width = window.innerWidth);
+			let height = (canvas.height = window.innerHeight);
+
+			window.addEventListener("resize", function () {
+				width = canvas.width = window.innerWidth;
+				height = canvas.height = window.innerHeight;
+			});
+
+			const puffs = [];
+			const maxPuffs = 65;
+
+			let mouseX = width / 2;
+			let mouseY = height / 2;
+			let lastMoveTime = Date.now();
+			let lastTrailSpawn = 0;
+			let lastGatherSpawn = 0;
+			let anchorX = mouseX;
+			let anchorY = mouseY;
+
+			function createPuff(x, y, mode) {
+				if (puffs.length >= maxPuffs) {
+					puffs.shift();
+				}
+
+				const angle = Math.random() * Math.PI * 2;
+
+				if (mode === "trail") {
+					// 이동 시
+					return {
+						mode: "trail",
+						x: x + (Math.random() - 0.5) * 8,
+						y: y + (Math.random() - 0.5) * 8,
+						vx: Math.cos(angle) * 0.25 + 0.2,
+						vy: Math.sin(angle) * 0.25 - 0.15,
+						radius: 8 + Math.random() * 6,
+						maxRadius: 18,
+						alpha: 0.11,
+						decay: 0.0045,
+						phase: Math.random() * Math.PI * 2
+					};
+				}
+
+				const dist = 6 + Math.random() * 26;
+				return {
+					mode: "gather",
+					anchorX: anchorX,
+					anchorY: anchorY,
+					offsetX: Math.cos(angle) * dist,
+					offsetY: Math.sin(angle) * dist * 0.72, // 가로로 퍼진 비율
+					x: x + Math.cos(angle) * (dist + 18),
+					y: y + Math.sin(angle) * (dist + 18),
+					radius: 9 + Math.random() * 8,
+					maxRadius: 34 + Math.random() * 18,
+					alpha: 0.02,
+					targetAlpha: 0.14 + Math.random() * 0.06,
+					growSpeed: 0.24 + Math.random() * 0.14,
+					phase: Math.random() * Math.PI * 2,
+					age: 0,
+					maxAge: 210 + Math.random() * 80
+				};
+			}
+
+			window.addEventListener("mousemove", function (e) {
+				mouseX = e.clientX;
+				mouseY = e.clientY;
+				lastMoveTime = Date.now();
+				anchorX = mouseX;
+				anchorY = mouseY;
+
+				const now = Date.now();
+				if (now - lastTrailSpawn < 55) return;
+				lastTrailSpawn = now;
+
+				puffs.push(createPuff(mouseX, mouseY, "trail"));
+			});
+
+			function drawPuff(p) {
+				const grad = ctx.createRadialGradient(
+					p.x - p.radius * 0.15,
+					p.y - p.radius * 0.15,
+					p.radius * 0.05,
+					p.x,
+					p.y,
+					p.radius
+				);
+				grad.addColorStop(0, `rgba(255, 255, 255, ${p.alpha})`);
+				grad.addColorStop(0.55, `rgba(252, 249, 240, ${p.alpha * 0.55})`);
+				grad.addColorStop(1, "rgba(255, 255, 255, 0)");
+
+				ctx.fillStyle = grad;
+				ctx.beginPath();
+				ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+				ctx.fill();
+			}
+
+			function loop() {
+				const now = Date.now();
+				// 0.5초 이상 멈추면 구름이 뭉침
+				const isStopped = now - lastMoveTime > 500;
+
+				if (isStopped && now - lastGatherSpawn > 95) {
+					lastGatherSpawn = now;
+					puffs.push(createPuff(anchorX, anchorY, "gather"));
+				}
+
+				ctx.clearRect(0, 0, width, height);
+
+				for (let i = puffs.length - 1; i >= 0; i--) {
+					const p = puffs[i];
+					p.phase += 0.025;
+
+					if (p.mode === "trail") {
+						p.x += p.vx + Math.cos(p.phase) * 0.12;
+						p.y += p.vy + Math.sin(p.phase) * 0.1;
+						p.radius = Math.min(p.radius + 0.08, p.maxRadius);
+						p.alpha -= p.decay;
+					} else {
+						const targetX = p.anchorX + p.offsetX + Math.cos(p.phase) * 4;
+						const targetY = p.anchorY + p.offsetY + Math.sin(p.phase) * 2.5 - p.age * 0.03;
+
+						p.x += (targetX - p.x) * 0.05;
+						p.y += (targetY - p.y) * 0.05;
+
+						if (p.radius < p.maxRadius) {
+							p.radius += p.growSpeed;
+						}
+
+						p.age += 1;
+						if (p.age < 55) {
+							p.alpha = Math.min(p.alpha + 0.004, p.targetAlpha);
+						} else {
+							p.alpha -= 0.0014;
+							p.offsetX += 0.08;
+							p.offsetY -= 0.06;
+						}
+					}
+
+					if (p.alpha <= 0.003) {
+						puffs.splice(i, 1);
+						continue;
+					}
+
+					drawPuff(p);
+				}
+
+				requestAnimationFrame(loop);
+			}
+
+			requestAnimationFrame(loop);
+		})();
+	</script>
+</body>
+
+</html>
